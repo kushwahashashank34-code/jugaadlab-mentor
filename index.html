@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>JugaadLab Mentor — Student STEM &amp; Tech Project Studio</title>
+  </head>
+  <body>
+    <div id="root">
+      <div style="padding:24px;font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif;color:#475569;font-size:14px;">
+        Loading JugaadLab Mentor...
+      </div>
+    </div>
+    <script>
+      window.addEventListener('error', function (e) {
+        var r = document.getElementById('root');
+        if (r && r.innerText.indexOf('Loading JugaadLab') !== -1) {
+          r.innerHTML = '<div style="padding:20px;font-family:sans-serif;color:#be123c;background:#fff1f2;border:1px solid #fecdd3;border-radius:10px;margin:16px"><strong>Load Error:</strong> ' + (e.message || 'Unknown script error') + '</div>';
+        }
+      });
+    </script>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>
